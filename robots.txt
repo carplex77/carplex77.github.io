@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Disallow:
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Daum
+Allow: /
+
+Sitemap: https://carplex77.github.io/sitemap.xml
